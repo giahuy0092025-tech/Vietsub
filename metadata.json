@@ -1,0 +1,6 @@
+{
+  "name": "VietSub AI",
+  "description": "Công cụ dịch và tạo phụ đề tiếng Việt tự động cho video tiếng Trung bằng Gemini 3.6 Flash API",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
